@@ -1,0 +1,113 @@
+UI & Layout
+
+Centered the site title in the header.
+
+Moved the Cart button to the far left and reduced its size.
+
+Added primary navigation with quick-jump links to Specials and Menu.
+
+Restored consistent header spacing and responsive behavior.
+
+Improved mobile layout for header and menu cards.
+
+Specials Section
+
+Added dashed highlight box around the Specials grid.
+
+Restored specials disclaimer styling.
+
+Ensured Specials section uses proper grid class for styling.
+
+Added smooth in-page navigation support.
+
+Cart Experience
+
+Fixed cart drawer positioning and slide animation.
+
+Restored remove-item functionality.
+
+Restored clear cart button.
+
+Fixed live item count syncing (header + drawer).
+
+Fixed subtotal, tax, and total calculations.
+
+Added animated cart badge bump.
+
+Improved cart row layout and spacing.
+
+Checkout Flow
+
+Implemented full Checkout button.
+
+Added processing state on checkout.
+
+Added Order Success modal with generated order number.
+
+Cart now auto-clears after successful checkout.
+
+ESC key closes cart and success modal.
+
+Focus returns properly after closing cart.
+
+Customize Modal
+
+Restored full customize modal structure.
+
+Fixed toppings grid layout.
+
+Fixed live price updates.
+
+Restored modal animation and accessibility roles.
+
+Cookie Compliance
+
+Fixed cookie banner visibility logic.
+
+Fixed accept button behavior and persistence.
+
+Ensured banner properly hides after consent.
+
+Accessibility Improvements
+
+Added working skip link.
+
+Added focus-visible outlines on interactive elements.
+
+Ensured modals use aria-modal and proper roles.
+
+Improved keyboard navigation for cart and modals.
+
+Added aria-live toast region.
+
+Visual Polish
+
+Added toast notification animation.
+
+Improved button hover/active states.
+
+Standardized shadows and spacing.
+
+Improved modal entrance animation.
+
+Added responsive adjustments for small screens.
+
+Code Quality
+
+Removed explanatory/comment clutter per requirement.
+
+Eliminated duplicate CSS rules.
+
+Fixed ID mismatches between HTML, CSS, and JS.
+
+Ensured pricing constants compatibility.
+
+Cleaned unused or conflicting styles.
+
+Standardized file structure (styles/ and scripts/).
+
+Navigation Enhancement
+
+Added direct “Specials” jump button in header.
+
+Enabled smooth scrolling behavior.

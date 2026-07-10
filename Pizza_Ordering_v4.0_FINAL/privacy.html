@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Privacy Policy | Local Pizzeria</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/menu.css">
+  <link rel="stylesheet" href="styles/accessibility.css">
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header>
+    <h1>Local Pizzeria</h1>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a class="nav-btn" href="index.html#menu">Menu</a>
+      <a class="nav-btn" href="index.html#specials">Specials</a>
+      <a class="nav-btn" href="privacy.html" aria-current="page">Privacy</a>
+      <a class="nav-btn" href="terms.html">Terms</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="menu-card">
+      <h2>Privacy Policy</h2>
+      <p><strong>Last updated:</strong> February 26, 2026</p>
+
+      <h3>1) What this project is</h3>
+      <p>
+        This website is a student/demo pizza ordering system. It uses your browser to store cart and order information
+        so the shopping cart works across refreshes during a session.
+      </p>
+
+      <h3>2) What information we collect</h3>
+      <p>This site may collect or store the following information:</p>
+      <ul>
+        <li>
+          <strong>Cart data:</strong> items added to your cart, quantity, size, crust, toppings, and instructions.
+          (Stored in your browser’s local storage under the key <code>pizzaCart</code>.) [1](https://mcd-tools.atlassian.net/wiki/spaces/AT/pages/48530218/SpringBoot+Code+Best+Practices)
+        </li>
+        <li>
+          <strong>Coupon data:</strong> the coupon code you apply.
+          (Stored in local storage under the key <code>coupon</code>.) [1](https://mcd-tools.atlassian.net/wiki/spaces/AT/pages/48530218/SpringBoot+Code+Best+Practices)
+        </li>
+        <li>
+          <strong>Order history:</strong> completed orders including order id, customer name/email, items, total, and timestamp.
+          (Stored in local storage under the key <code>pizzaOrderHistory</code>.) [1](https://mcd-tools.atlassian.net/wiki/spaces/AT/pages/48530218/SpringBoot+Code+Best+Practices)
+        </li>
+        <li>
+          <strong>Checkout fields:</strong> name and email are collected for the checkout experience and receipt messaging.
+          (Name/email are included in the saved order record.) [1](https://mcd-tools.atlassian.net/wiki/spaces/AT/pages/48530218/SpringBoot+Code+Best+Practices)
+        </li>
+      </ul>
+
+      <h3>3) Payment information (important)</h3>
+      <p>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luciano's Pizzeria</title>
+
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/menu.css" />
+  <link rel="stylesheet" href="styles/accessibility.css" />
+</head>
+
+<body>
+
+<a href="#menu" class="skip-link">Skip to content</a>
+
+<header class="site-header">
+  <button id="open-cart-btn" aria-label="Open cart">
+    🛒 Cart (<span id="cart-count-header">0</span>)
+  </button>
+
+  <h1 class="site-title">Luciano's Pizzeria</h1>
+
+  <nav class="primary-nav" aria-label="Primary navigation">
+    <a class="nav-btn" href="#specials">Specials</a>
+    <a class="nav-btn" href="#menu">Menu</a>
+  </nav>
+</header>
+
+<main id="menu">
+
+  <section id="specials" aria-labelledby="specials-heading">
+    <h2 id="specials-heading">Limited-time deals—don’t miss out! 🍕</h2>
+    <div id="specials-grid" class="menu-grid specials-grid"></div>
+    <p class="specials-disclaimer">
+      <em>Customization Not Available. Specials vary by location.</em>
+    </p>
+  </section>
+
+  <section aria-labelledby="menu-heading">
+    <h2 id="menu-heading">Full Menu</h2>
+    <div id="menu-grid" class="menu-grid"></div>
+  </section>
+
+</main>
+
+<div id="cart-overlay" class="cart-overlay"></div>
+
+<aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+  <button id="close-cart-btn" type="button">Close</button>
+  <h2>Your Cart</h2>
+
+  <div id="cart-items"></div>
+
+<div class="cart-summary">
+  <div>Items: <span id="cart-count">0</span></div>
+  <div>Subtotal: $<span id="cart-subtotal">0.00</span></div>
+
+<div class="coupon-row">
+  <label for="coupon-code"><strong>Coupon:</strong></label>
+  <input id="coupon-code" type="text" placeholder="Enter code" />
+  <button id="apply-coupon-btn" type="button">Apply</button>
+  <span id="coupon-msg"></span>
+</div>
+  <div>Discount: -$<span id="cart-discount">0.00</span></div>
+
+  <div>Tax: $<span id="cart-tax">0.00</span></div>
+  <div><strong>Total: $<span id="cart-total">0.00</span></strong></div>
+</div>
+
+  <button id="checkout-btn" type="button">Checkout</button>
+  <button id="clear-cart-btn" type="button">Clear Cart</button>
+</aside>
+
+<div id="customize" class="modal-backdrop" hidden>
+  <div class="modal-content" role="dialog" aria-modal="true">
+    <button id="close-customize-x" type="button" aria-label="Close">✕</button>
+    <h2 id="customize-title"></h2>
+    <div id="customize-options"></div>
+    <button id="add-to-cart-btn" type="button">Add to Cart</button>
+  </div>
+</div>
+
+<div id="order-success" class="modal-backdrop" hidden>
+  <div class="modal-content" role="dialog" aria-modal="true">
+    <h2>Order Confirmed</h2>
+    <p>Your order number is <strong>#<span id="order-number"></span></strong></p>
+    <button id="success-close-btn" type="button">Close</button>
+  </div>
+</div>
+
+<div id="secure-checkout" class="modal-backdrop" hidden>
+  <div class="modal-content" role="dialog" aria-modal="true">
+    <h2 style="color:#c92d39;">Secure Checkout</h2>
+
+    <div class="custom-row">
+      <label for="checkout-name"><strong>Full Name</strong></label>
+      <input
+  id="checkout-name"
+  type="text"
+  placeholder="Jane Doe"
+  required
+  minlength="2"
+  maxlength="60"
+  autocomplete="name"
+  />
+
+    </div>
+
+    <div class="custom-row">
+      <label for="checkout-email"><strong>Email Address</strong></label>
+      <input
+  id="checkout-email"
+  type="email"
+  placeholder="jane@example.com"
+  required
+  autocomplete="email"
+  />
+    </div>
+
+    <div class="custom-row">
+      <label for="checkout-card"><strong>Card Number</strong></label>
+    <input
+  id="checkout-card"
+  type="text"
+  inputmode="numeric"
+  placeholder="4242 4242 4242 4242"
+  maxlength="19"
+  required
+  autocomplete="cc-number"
+  />
+    </div>
+
+    <button id="confirm-pay-btn" class="primary-btn">
+      Confirm & Pay
+    </button>
+
+    <button id="cancel-checkout-btn" type="button">
+      Cancel
+    </button>
+  </div>
+</div>
+
+<div id="cookie-banner" class="cookie-banner">
+  <p>This site uses cookies to improve your experience.</p>
+  <button id="cookie-accept" type="button">Accept</button>
+</div>
+
+<footer class="site-footer">
+  <p>© 2026 Luciano's Pizzeria</p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="scripts/data.js"></script>
+<script src="scripts/pricing.js"></script>
+<script src="scripts/customize.js"></script>
+<script src="scripts/menu.js"></script>
+<script src="scripts/security.js"></script>
+<script src="scripts/app.js"></script>
+
+</body>
+</html>
+
+<footer>
+  <a href="privacy.html">Privacy Policy</a> |
+  <a href="terms.html">Terms of Use</a>
+</footer>
